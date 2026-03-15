@@ -1,0 +1,22 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+
+# OCR outputs
+backend/output/
+backend/*.json
+backend/*_ocr_res_img.jpg
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# Env files
+.env
+*.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/settings.json
